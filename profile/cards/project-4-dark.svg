@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img" aria-label="Clothing-Shopping-App (Kotlin)">
+  <title>Clothing-Shopping-App (Kotlin)</title>
+  <desc>Android e-commerce app built with Jetpack Compose, Room Database, Firebase, and MVVM.</desc>
+  <defs>
+    <style>
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: block; src: url('data:font/woff2;base64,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') format('woff2'); }
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; font-display: block; src: url('data:font/woff2;base64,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') format('woff2'); }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      
+    .pj-bar { transform-origin: 34px 10px; animation: pj-fill 12s ease-out infinite; }
+    @keyframes pj-fill {
+      0%, 4.20% { transform: scaleX(0); opacity: 0.2; }
+      16.20%, 88% { transform: scaleX(1); opacity: 1; }
+      96%, 100% { transform: scaleX(0); opacity: 0.2; }
+    }
+    .pj-body { animation: pj-fade 12s ease-out infinite; }
+    @keyframes pj-fade {
+      0%, 4.20% { opacity: 0.15; transform: translateY(5px); }
+      14.20%, 88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0.15; transform: translateY(0); }
+    }
+    .pj-pip { animation: pj-pop 12s ease-out infinite; }
+    @keyframes pj-pop {
+      0%, 4.20% { opacity: 0.2; }
+      18.20%, 88% { opacity: 1; }
+      96%, 100% { opacity: 0.2; }
+    }
+  
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+    
+  </defs>
+  <rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  
+    <!-- Top accent strip -->
+    <rect class="pj-bar" x="34" y="0.75" width="562" height="3" rx="1.5" fill="#E1141A"/>
+
+    <g class="pj-body">
+      <!-- Square repo icon -->
+      <g transform="translate(34, 34)" fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="2" width="16" height="16" rx="3"/>
+        <line x1="6" y1="7" x2="12" y2="7"/>
+        <line x1="6" y1="11" x2="10" y2="11"/>
+      </g>
+      <text x="64" y="49" class="mono" font-size="17.5" font-weight="700" fill="#FBF3EC">Clothing-Shopping-App</text>
+
+      <!-- External arrow icon -->
+      <g transform="translate(578, 34)" fill="none" stroke="#A98F8B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 13L13 5"/>
+        <path d="M6 5h7v7"/>
+      </g>
+
+      <!-- Description -->
+      <text x="34" y="88" class="mono" font-size="14" fill="#A98F8B">Android e-commerce app built with Jetpack Compose, Room</text><text x="34" y="113" class="mono" font-size="14" fill="#A98F8B">Database, Firebase, and MVVM.</text>
+
+      <line x1="34" y1="146" x2="596" y2="146" stroke="#2E1A1C" stroke-width="1"/>
+
+      <!-- Language square + tags -->
+      <rect class="pj-pip" x="34" y="170" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+      <text x="52" y="180" class="mono" font-size="12.5" fill="#FBF3EC">Kotlin</text>
+      
+      <rect x="116.8" y="164" width="70" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="151.8" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">Android</text>
+    
+      <rect x="194.8" y="164" width="70" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="229.8" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">Compose</text>
+    
+      <rect x="272.8" y="164" width="77" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="311.3" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">Firebase</text>
+    
+    </g>
+  
+</svg>

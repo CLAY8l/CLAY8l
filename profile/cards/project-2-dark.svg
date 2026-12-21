@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img" aria-label="BI-DataMining (Python)">
+  <title>BI-DataMining (Python)</title>
+  <desc>Employee absence analysis with data warehousing, OLAP, Power BI, and K-Means clustering.</desc>
+  <defs>
+    <style>
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: block; src: url('data:font/woff2;base64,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') format('woff2'); }
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; font-display: block; src: url('data:font/woff2;base64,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') format('woff2'); }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      
+    .pj-bar { transform-origin: 34px 10px; animation: pj-fill 12s ease-out infinite; }
+    @keyframes pj-fill {
+      0%, 1.40% { transform: scaleX(0); opacity: 0.2; }
+      13.40%, 88% { transform: scaleX(1); opacity: 1; }
+      96%, 100% { transform: scaleX(0); opacity: 0.2; }
+    }
+    .pj-body { animation: pj-fade 12s ease-out infinite; }
+    @keyframes pj-fade {
+      0%, 1.40% { opacity: 0.15; transform: translateY(5px); }
+      11.40%, 88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0.15; transform: translateY(0); }
+    }
+    .pj-pip { animation: pj-pop 12s ease-out infinite; }
+    @keyframes pj-pop {
+      0%, 1.40% { opacity: 0.2; }
+      15.40%, 88% { opacity: 1; }
+      96%, 100% { opacity: 0.2; }
+    }
+  
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+    
+  </defs>
+  <rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  
+    <!-- Top accent strip -->
+    <rect class="pj-bar" x="34" y="0.75" width="562" height="3" rx="1.5" fill="#E1141A"/>
+
+    <g class="pj-body">
+      <!-- Square repo icon -->
+      <g transform="translate(34, 34)" fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="2" width="16" height="16" rx="3"/>
+        <line x1="6" y1="7" x2="12" y2="7"/>
+        <line x1="6" y1="11" x2="10" y2="11"/>
+      </g>
+      <text x="64" y="49" class="mono" font-size="19" font-weight="700" fill="#FBF3EC">BI-DataMining</text>
+
+      <!-- External arrow icon -->
+      <g transform="translate(578, 34)" fill="none" stroke="#A98F8B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 13L13 5"/>
+        <path d="M6 5h7v7"/>
+      </g>
+
+      <!-- Description -->
+      <text x="34" y="88" class="mono" font-size="14" fill="#A98F8B">Employee absence analysis with data warehousing, OLAP,</text><text x="34" y="113" class="mono" font-size="14" fill="#A98F8B">Power BI, and K-Means clustering.</text>
+
+      <line x1="34" y1="146" x2="596" y2="146" stroke="#2E1A1C" stroke-width="1"/>
+
+      <!-- Language square + tags -->
+      <rect class="pj-pip" x="34" y="170" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+      <text x="52" y="180" class="mono" font-size="12.5" fill="#FBF3EC">Python</text>
+      
+      <rect x="116.8" y="164" width="52" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="142.8" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">BI</text>
+    
+      <rect x="176.8" y="164" width="52" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="202.8" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">OLAP</text>
+    
+      <rect x="236.8" y="164" width="91" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="282.3" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">Clustering</text>
+    
+    </g>
+  
+</svg>

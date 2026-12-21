@@ -1,49 +1,115 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+RACHID+NEDDABEL;Data+%26+AI+Future+Engineer;Transforming+data+into+insights;Building+intelligent+solutions" alt="Typing SVG" />
-</div>
-
-<h3 align="center">🎓Data & AI Future Engineer</h3>
 <p align="center">
-  <em>Transforming data into insights | Building intelligent solutions | Learning every day</em>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
+  <img alt="meeevxs — Data &amp;&amp; AI Engineer, Morocco" src="profile/cards/header-light.svg" width="100%">
+</picture>
 </p>
 
-### 📊 GitHub Statistics
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
+  <img alt="About meeevxs — git log" src="profile/cards/about-light.svg" width="100%">
+</picture>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CLAY8l&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&border_radius=10" height="160" alt="stats graph" />
-  <img width="20" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CLAY8l&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false&border_radius=10" height="160" alt="languages graph" />
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
+  <img alt="meeevxs tech stack" src="profile/cards/stack-light.svg" width="100%">
+</picture>
+</p>
 
-### 📫 Connect With Me
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
+  <img alt="CLAY8l GitHub stats" src="profile/cards/stats-light.svg" width="49%">
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
+  <img alt="CLAY8l top languages" src="profile/cards/languages-light.svg" width="49%">
+</picture>
+</p>
 
-<div align="center">
-  <a href="mailto:rachidneddabel25@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail" />
-  </a>
-  <a href="https://linkedin.com/in/meeevxs.dev">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
+  <img alt="CLAY8l contribution streak" src="profile/cards/streak-light.svg" width="100%">
+</picture>
+</p>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg">
+  <img alt="Projects" src="profile/cards/projects-heading-light.svg" width="100%">
+</picture>
+</p>
 
-### 🐍 Contribution Graph
+<p align="center">
+<a href="https://github.com/CLAY8l/DataMind"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
+  <img alt="DataMind — Distributed AI-powered data analysis and intelligence platform for e-commerce." src="profile/cards/project-1-light.svg" width="49%">
+</picture></a>
+&nbsp;
+<a href="https://github.com/CLAY8l/BI-DataMining"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
+  <img alt="BI-DataMining — Employee absence analysis with data warehousing, OLAP, Power BI, and K-Means clustering." src="profile/cards/project-2-light.svg" width="49%">
+</picture></a>
+</p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CLAY8l/CLAY8l/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CLAY8l/CLAY8l/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/CLAY8l/CLAY8l/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+<p align="center">
+<a href="https://github.com/CLAY8l/Cleaning-Bank-Marketing-Campaign-Data"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
+  <img alt="Cleaning-Bank-Marketing-Campaign-Data — Tidy bank marketing dataset pipeline splitting, updating values, and exporting typed CSVs." src="profile/cards/project-3-light.svg" width="49%">
+</picture></a>
+&nbsp;
+<a href="https://github.com/CLAY8l/Clothing-Shopping-App"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
+  <img alt="Clothing-Shopping-App — Android e-commerce app built with Jetpack Compose, Room Database, Firebase, and MVVM." src="profile/cards/project-4-light.svg" width="49%">
+</picture></a>
+</p>
 
----
+<p align="center">
+<a href="https://instagram.com/meeevxs"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
+  <img alt="Instagram: @meeevxs" src="profile/cards/link-1-light.svg" width="23%">
+</picture></a>
+&nbsp;
+<a href="https://github.com/CLAY8l"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
+  <img alt="GitHub: @CLAY8l" src="profile/cards/link-2-light.svg" width="23%">
+</picture></a>
+&nbsp;
+<a href="https://linkedin.com/in/meeevxs.dev"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
+  <img alt="LinkedIn: in/meeevxs.dev" src="profile/cards/link-3-light.svg" width="23%">
+</picture></a>
+&nbsp;
+<a href="mailto:rachidneddabel25@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
+  <img alt="Email: rachidneddabel25@gmail.com" src="profile/cards/link-4-light.svg" width="23%">
+</picture></a>
+</p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=CLAY8l&color=blueviolet&style=flat-square&label=Profile+Views" alt="profile views" />
-</div>
-
-<div align="center">
-  <em>💻 "Data is the new oil, but analytics is the combustion engine" 💻</em>
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
+  <img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" width="100%">
+</picture>
+</p>

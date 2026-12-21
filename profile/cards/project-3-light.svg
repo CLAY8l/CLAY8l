@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img" aria-label="Cleaning-Bank-Marketing-Campaign-Data (Jupyter Notebook)">
+  <title>Cleaning-Bank-Marketing-Campaign-Data (Jupyter Notebook)</title>
+  <desc>Tidy bank marketing dataset pipeline splitting, updating values, and exporting typed CSVs.</desc>
+  <defs>
+    <style>
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: block; src: url('data:font/woff2;base64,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') format('woff2'); }
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; font-display: block; src: url('data:font/woff2;base64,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') format('woff2'); }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      
+    .pj-bar { transform-origin: 34px 10px; animation: pj-fill 12s ease-out infinite; }
+    @keyframes pj-fill {
+      0%, 2.80% { transform: scaleX(0); opacity: 0.2; }
+      14.80%, 88% { transform: scaleX(1); opacity: 1; }
+      96%, 100% { transform: scaleX(0); opacity: 0.2; }
+    }
+    .pj-body { animation: pj-fade 12s ease-out infinite; }
+    @keyframes pj-fade {
+      0%, 2.80% { opacity: 0.15; transform: translateY(5px); }
+      12.80%, 88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0.15; transform: translateY(0); }
+    }
+    .pj-pip { animation: pj-pop 12s ease-out infinite; }
+    @keyframes pj-pop {
+      0%, 2.80% { opacity: 0.2; }
+      16.80%, 88% { opacity: 1; }
+      96%, 100% { opacity: 0.2; }
+    }
+  
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+    
+  </defs>
+  <rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  
+    <!-- Top accent strip -->
+    <rect class="pj-bar" x="34" y="0.75" width="562" height="3" rx="1.5" fill="#E1141A"/>
+
+    <g class="pj-body">
+      <!-- Square repo icon -->
+      <g transform="translate(34, 34)" fill="none" stroke="#9A0B10" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="2" width="16" height="16" rx="3"/>
+        <line x1="6" y1="7" x2="12" y2="7"/>
+        <line x1="6" y1="11" x2="10" y2="11"/>
+      </g>
+      <text x="64" y="49" class="mono" font-size="14.5" font-weight="700" fill="#1E0B0C">Cleaning-Bank-Marketing-Campaign-Data</text>
+
+      <!-- External arrow icon -->
+      <g transform="translate(578, 34)" fill="none" stroke="#7A5E5A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 13L13 5"/>
+        <path d="M6 5h7v7"/>
+      </g>
+
+      <!-- Description -->
+      <text x="34" y="88" class="mono" font-size="14" fill="#7A5E5A">Tidy bank marketing dataset pipeline splitting, updating</text><text x="34" y="113" class="mono" font-size="14" fill="#7A5E5A">values, and exporting typed CSVs.</text>
+
+      <line x1="34" y1="146" x2="596" y2="146" stroke="#EAD3CC" stroke-width="1"/>
+
+      <!-- Language square + tags -->
+      <rect class="pj-pip" x="34" y="170" width="11" height="11" rx="2.5" fill="#E1141A"/>
+      <text x="52" y="180" class="mono" font-size="12.5" fill="#1E0B0C">Jupyter Notebook</text>
+      
+      <rect x="194.8" y="164" width="52" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="220.8" y="179.5" class="mono" font-size="11.5" fill="#7A5E5A" text-anchor="middle">ETL</text>
+    
+      <rect x="254.8" y="164" width="112" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="310.8" y="179.5" class="mono" font-size="11.5" fill="#7A5E5A" text-anchor="middle">Data Cleaning</text>
+    
+      <rect x="374.8" y="164" width="63" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="406.3" y="179.5" class="mono" font-size="11.5" fill="#7A5E5A" text-anchor="middle">Pandas</text>
+    
+    </g>
+  
+</svg>

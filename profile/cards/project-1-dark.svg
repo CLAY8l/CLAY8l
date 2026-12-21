@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img" aria-label="DataMind (Python)">
+  <title>DataMind (Python)</title>
+  <desc>Distributed AI-powered data analysis and intelligence platform for e-commerce.</desc>
+  <defs>
+    <style>
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: block; src: url('data:font/woff2;base64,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') format('woff2'); }
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; font-display: block; src: url('data:font/woff2;base64,d09GMgABAAAAAAR4ABAAAAAACGQAAAQcAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoUAhBwLGgABNgIkAzAEIAWEJgcgDAcbzAajonYvSglkf33AyVWsgyGsZBA4DBUQjlCxW6sfFopgw8M+9jB0qY1QsRoRq+GNlzD6aoRQNKRhT/A875917v0/meS9kbEEu2SNyp0qqughdtsNptaaqC2fVPXE98GrZplOyETRUsggzO2M3GiZxDTqpjCRA8IWc6g3+XrThZ6VT0Do2k8oGL8zGsAUWl5dXfY/gLpi//+vpnNndrDh1g0ozDjabXv6OXpnrE3bLaAy3GmodsEBCrQwQAwUG3Q3MZBneQoBQgEAxUFwEDx4EELwIwhgSLVnuN+AYeOYwgXo6QEQwFDLaWTEHbTrVrAAyLgxQzPN/C3jKzbJspVzlzEFCIIL4HO8KHI6uzpJ76W56B6dxBBD3RiSGSijF0MKfrxC4W8ypBjiLJlgdnY/gdMppZkMn3n/HDRfX4FM4wiCDwVijQC5RjYuXLROgMVr9jKJQIg1hoOgEskQIIACiFfvgU5iSP8BUMABYo0iQKwxJhki2pJRlExuEQ1tCBLkJtqf4EiWBB5wCZ4QZOX5EQCEApAILPDQwK86YoFQJPRpj8RG4P5Qk5ZmE8JNfEyo9di9+hQN7Cdmgt0r4gTZmJ4j40/FuGWwrpHg9SIyJpkpp5Rh/E6LrI0eHGZPSzTPn9u9ihoxJYFN2HtFzB4k0OeUaHVgqNhOEOuOSkJB5jShtGyf5OwKU4v1WGxjcKOGM8oatucIsaz8ahgNWMvSFQlWu5cI4ND/hixraJk/IKp/y4JljUOmrplW31kXVdtZP41GtH9swPfnl6mpf0f6fn94tf6z0rND1pvFDY1JbDvvmV7gW+fZWP/PP//42YVwAsu17ioKzRJBasT51PDNpVoHtrODs/qa0VIYeFSpc9aJXDvzX+cWhOn0j5nH1B9nz2VS7ljY9ZrmfDivzhfvvfYdGd7EKv019zWDKuW52vvaiQxb8+k6tzrj5eIwPP98MW/PPSLkSdSxEnJVVmpkUl9tnkUj87nI0uPq4yfuicerHy/Vqp5Wn0L08m9kZd3Ij19G85kAvNjo8uA4wDBDWu5E22eGAa13q9o//Cei9b/PcX4AXj8SwOmv+q09GTrV+UXwogAIfBbSSSNmd9QKhvE4VCdRlAhpenjzw4hA9E5DwCsECOUwPq7h3es8BwUse3AQ1w/c40MZFFL9BhUf94IO9a6DLvnqQQ/JvAEvuXhJAqHEB734uBeMIBTjzUhmgDEohAZSANSAQ7TkdCB6+qCgDsiJ1YAgcSIoJIqEEwXXltXB4iC9DChJ8ToFxco24AYYm8smQc544RPrdv79R10otDPsWxxASR4KIN1CZ4EbPhPHoqA6WiDAYQDqo7CY+EqGIBp9k5GMTA8C6htokmqhEGR8WdkbOwKjeMX1zKc0hNB9S3q2X3L3AwAAAA==') format('woff2'); }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      
+    .pj-bar { transform-origin: 34px 10px; animation: pj-fill 12s ease-out infinite; }
+    @keyframes pj-fill {
+      0%, 0.00% { transform: scaleX(0); opacity: 0.2; }
+      12.00%, 88% { transform: scaleX(1); opacity: 1; }
+      96%, 100% { transform: scaleX(0); opacity: 0.2; }
+    }
+    .pj-body { animation: pj-fade 12s ease-out infinite; }
+    @keyframes pj-fade {
+      0%, 0.00% { opacity: 0.15; transform: translateY(5px); }
+      10.00%, 88% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0.15; transform: translateY(0); }
+    }
+    .pj-pip { animation: pj-pop 12s ease-out infinite; }
+    @keyframes pj-pop {
+      0%, 0.00% { opacity: 0.2; }
+      14.00%, 88% { opacity: 1; }
+      96%, 100% { opacity: 0.2; }
+    }
+  
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+    
+  </defs>
+  <rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  
+    <!-- Top accent strip -->
+    <rect class="pj-bar" x="34" y="0.75" width="562" height="3" rx="1.5" fill="#E1141A"/>
+
+    <g class="pj-body">
+      <!-- Square repo icon -->
+      <g transform="translate(34, 34)" fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="2" width="16" height="16" rx="3"/>
+        <line x1="6" y1="7" x2="12" y2="7"/>
+        <line x1="6" y1="11" x2="10" y2="11"/>
+      </g>
+      <text x="64" y="49" class="mono" font-size="19" font-weight="700" fill="#FBF3EC">DataMind</text>
+
+      <!-- External arrow icon -->
+      <g transform="translate(578, 34)" fill="none" stroke="#A98F8B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 13L13 5"/>
+        <path d="M6 5h7v7"/>
+      </g>
+
+      <!-- Description -->
+      <text x="34" y="88" class="mono" font-size="14" fill="#A98F8B">Distributed AI-powered data analysis and intelligence</text><text x="34" y="113" class="mono" font-size="14" fill="#A98F8B">platform for e-commerce.</text>
+
+      <line x1="34" y1="146" x2="596" y2="146" stroke="#2E1A1C" stroke-width="1"/>
+
+      <!-- Language square + tags -->
+      <rect class="pj-pip" x="34" y="170" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+      <text x="52" y="180" class="mono" font-size="12.5" fill="#FBF3EC">Python</text>
+      
+      <rect x="116.8" y="164" width="52" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="142.8" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">AI</text>
+    
+      <rect x="176.8" y="164" width="112" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="232.8" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">Data Platform</text>
+    
+      <rect x="296.8" y="164" width="91" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="342.3" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">E-commerce</text>
+    
+    </g>
+  
+</svg>

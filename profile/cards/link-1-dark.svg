@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="88" viewBox="0 0 300 88" role="img" aria-label="Instagram — @meeevxs">
+  <title>Instagram — @meeevxs</title>
+  <desc>Link button to Instagram.</desc>
+  <defs>
+    <style>
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: block; src: url('data:font/woff2;base64,d09GMgABAAAAAARwABAAAAAACEAAAAQVAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhgbHhwoBmA/U1RBVF4AZBEICoUchDULEgABNgIkAxIEIAWEPgcgDAcbrQajooRNssn+IsE21fZDFWGCQWgChpLBrFunG68gEDUyWDyiLo4UfxImeBbP//9+tH3u+5hqmoh5Ik3DQqJOxiTTCElldY2iiWw+pFdN9pw5WVnIWevAl11LlVCS9RMu7ndjyzgM3Ot/AHPYurkSi1jl5zc0sWzb/F9Ob2yg82tMkSjDXvStsXHSmBbtCZTBXHgYtQV7WYBFsgC0Nx3YqC+MnkmJmIiYjX3xEgwFRDShXRhsqkLIhk1sMYjXwf//weDmq0a4NX3xkAckg2dQV/tzRj/qGPgB29fZ6dWeUaAYBNXjDW0bADww03j//HtK+5OlMyGX3pqaX68xU4yIgQpjRWEuwtFDthCCI4e7kBFivmyxmqiMBBA0VLqcoe6g+Nb0AnkECi3ZlOU1ou0BjJQqCjONMnMLihh/4rHurt0uOuOUkwU6IxHTCGAGsowk6ddkIsDR4S05rkUJ5qO1TUm5bcn4yufPEWSBX8BVfAYkgnnCVVsCn0KVBUJXAkiCMRDA3AVPnv1gNaztGguNWpDoykjEVz5/XAx3DNyHLrKgu6XPhSwwdIbL0J0Xbft/YP50SZ4R9AGFWqjYcyFv16USFVRDlRJKtuzI2rYrRwblClS6dWf25u2Z4sGIqPRCEbRh/hG6cljQwgMmQymZ9EW25gmdqlWEN3Vjv7MIzP+GBEzf0akd2TraqelG7BbWjOLSLro4eajzn0kZTw7xa4hV2ChleAijYEUxgFjNI6a/aI6pb24jDR+pr2muqu/s5YweFB0qv11Y8K78MP1QxbvCwsvwx4H8uF5heQpLqcYa67v6Kys+PWdAfhKXTmVq+Npqno6xV6n4X1fd8b66fO4oA8qT+Cw6Wy81gJ9VpZ7w7y9sHS1cH/GrrlWB9hv5V1GH64Tjfk/NfYf7hP0qvJ7nCF9yPKL3fpuMXALkS5IZKnmhXKwcXTBOEbPd/f1u9llaT2FF9d5WjMxlj7PJXKx1b83T3ARKTF8Vh17TrTQGbWKTI6ChsqLr6vBOb4uzrna6Zbxl+gEAIKj1XUnf31W6ET1f41v7CC+fX94JL188/fSz739DydsH9Fcg/CigAYP6V9IFAg2Rz6UkQaTUox2wDIKBzhroiv5ufk1hiGOadINwx49LGFO9FZbhHgubHhuFnaUswn4mYwv6W6xcKQw1vqHLcGSEhg/+pUZCsY+XG86DIQTnYmckY2ZnZRPCZBZCFICz8wji8PLwaiJkZhXmgguQMgsIsvPyKNWuWbs2bXFb6aaqVBfoKQOYiAbKi1nlhfkkXj4TAjPGSrVrPZ2lxAIyVzPyUL4ALwczo+hwmLAQG68Al1OtzLAQH5ber0ULK7t5vzCDZkZebi0FnbbM66sTBbX7f0A7IOJv5P+SdScBAAA=') format('woff2'); }
+      @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; font-display: block; src: url('data:font/woff2;base64,d09GMgABAAAAAARcABAAAAAACEgAAAQDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAXBEICoVMhF4LFgABNgIkAxYEIAWEJgcgDAcbrAajooyw6cj+6oA3pDe6IaJGBUUtqjWtUuEhuta+KB3DJae7zRiGM2Bs9QnjMQMTYiuCZNlm9wqlFiFRyNIc6hWWIBTC4xAKjChVuS7pDteG5tJLgeERMHlOHui+HaNCVp1RJKfWqU74TY953nbv38aUYRcG5nFCs2htu+AzuFTVSCkv0Ejtrt5jFXKA/geALWt5U00p3UxVnhmhYHh/X7o/7qf+WmB7Ppz4DHejTK2yKKyyiUxgnomRgAW0m01wA9IysN3mIF3gsxsRaAekFAqh0iwEWo1bgaysOQJgQAn/CAKtFpF0zdw7dTBYA2OANCuzkbcq8rAMArZV/9jFiwZIWgSiYejWAsCJabB+/n0l/UPIbBpy/NTIxTzCtF4hNEv068K8roO9EkSwf7EK0iX061EIGd0AAglR5y3ZAPILJAr06xbo12MD0KlZqk2zwhTVwEHatKrWM+Yjrzz1wN1CYAsBH18EraAf0IpvYg4AJRhLKcJr0S7Z57AwajTmVSrj0LwgRvEc1CqpdsGNFv7KSCQGxdQ8P1JVuCpmesqoqwZDNDgY7CLOhD4TPlwj7mqv336LmMMkhSPLs84NW4XYGOI2wgUFoj0doppSbFWNEGe2QFNvDr8BP5lPCNt28HFrqTfUw7cAjsTkvSci1jbIO2gcSqVQEDOOcvVXu/PvTu1tej7gu/WwqMNbDmevsykKJtXvOjHgPB5P52Eu1DmOzsiUUfNmUqgT0vVXSd92yA7wIJXe0B6SqEhh+UDvsukDmSZWRoU+0DjhwXJX6TTJX0XRaTXHwkf5Fg5HLEAFYiAgFWyzCEtMZXDMSs/W+3JJOl9u176pPV8+Mz93e+V57PnK6fn5qlgdOEkn8K0Vg8tu9KLlOH46wROyWWZBBKRIe/i6Oxp+OFc0X8UoF9eFOIdrFUbA3IA6SRaY1k8v/iAxWIfrq+fe6geTI2GrzVkM5EmJqrfbcHr33TaJXltbWQqaBrHRhMPuqUQIUHJHws6Je817T848OWzyhIB/v9kNQCCXys/7vZweX/4eiBcvcPfFf+HuaP+fiv/DWLx4E7UEwf+yZmOG+m+yHkLwmiIbYmIkLAScUvTogECrI81O1RsMBZ/V5lAhyhbceq4hjPsEqdktFJZcgdIiFCqjTILavC2hoN0g1JrdQpd2rYZu99Z21FVhaqwgTAUuKywPV1QC2eRBOi0YXE2bU11NHZNOXUVOSF5LGz76qA08LDxc3I2WDU3eKEQbL2ejI79QxSs/Pl+vruG41lfkDzNwYtuGQA/JV/NAm0dLhwh52a1ttTqgkroWyEA58g1ADW0ybGxFOKikI4Mlq66KjdfK/mKAqlsg2f/wACH5Mv8vv28D') format('woff2'); }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      
+    .lk-ico { animation: lk-pop 11s ease-out infinite; }
+    @keyframes lk-pop {
+      0%, 0.0% { opacity: 0.2; transform: scale(0.88); }
+      6.0%, 88% { opacity: 1; transform: scale(1); }
+      96%, 100% { opacity: 0.2; transform: scale(0.92); }
+    }
+    
+      .lk-p0 { animation: lk-pip-0 11s ease-out infinite; }
+      @keyframes lk-pip-0 {
+        0%, 0.0% { opacity: 0.15; }
+        4.0%, 88% { opacity: 1; }
+        96%, 100% { opacity: 0.15; }
+      }
+      .lk-p1 { animation: lk-pip-1 11s ease-out infinite; }
+      @keyframes lk-pip-1 {
+        0%, 1.4% { opacity: 0.15; }
+        5.4%, 88% { opacity: 1; }
+        96%, 100% { opacity: 0.15; }
+      }
+      .lk-p2 { animation: lk-pip-2 11s ease-out infinite; }
+      @keyframes lk-pip-2 {
+        0%, 2.8% { opacity: 0.15; }
+        6.8%, 88% { opacity: 1; }
+        96%, 100% { opacity: 0.15; }
+      }
+      .lk-p3 { animation: lk-pip-3 11s ease-out infinite; }
+      @keyframes lk-pip-3 {
+        0%, 4.2% { opacity: 0.15; }
+        8.2%, 88% { opacity: 1; }
+        96%, 100% { opacity: 0.15; }
+      }
+  
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+    
+  </defs>
+  <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  
+    <g class="lk-ico" style="transform-origin: 42px 44px;">
+      <rect x="18" y="20" width="48" height="48" rx="11" fill="#24100F" stroke="#2E1A1C" stroke-width="1.2"/>
+      <g transform="translate(30.0, 32.0) scale(1.0000)"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077" fill="#FF5A5E"/></g>
+    </g>
+    <rect class="lk-p0" x="251" y="18" width="6" height="6" rx="1.2" fill="#5A0D12"/><rect class="lk-p1" x="260" y="18" width="6" height="6" rx="1.2" fill="#9A1218"/><rect class="lk-p2" x="269" y="18" width="6" height="6" rx="1.2" fill="#E1141A"/><rect class="lk-p3" x="278" y="18" width="6" height="6" rx="1.2" fill="#FF5A5E"/>
+    <text x="80" y="42" class="mono" font-size="16" font-weight="700" fill="#FBF3EC">Instagram</text>
+    <text x="80" y="61" class="mono" font-size="11.5" fill="#A98F8B">@meeevxs</text>
+  
+</svg>

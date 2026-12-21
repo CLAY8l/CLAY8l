@@ -1,0 +1,115 @@
+{
+  "username": "CLAY8l",
+  "name": "meeevxs",
+  "role": "Data && AI Engineer",
+  "location": "Morocco",
+  "photo": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "feat: building DataMind AI ecommerce intelligence",
+      "date": "today"
+    },
+    {
+      "message": "learn: scaling ML pipelines, OLAP & LLM workflows",
+      "date": "this week"
+    },
+    {
+      "message": "ship: employee absence BI & K-Means clustering",
+      "date": "last month"
+    },
+    {
+      "message": "init: started data, Python & AI engineering journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "SQL", "icon": "mysql" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "Scikit-learn", "icon": "scikitlearn" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "Jupyter", "icon": "jupyter" },
+    { "name": "Power BI", "icon": "powerbi" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "DataMind",
+      "url": "https://github.com/CLAY8l/DataMind",
+      "description": "Distributed AI-powered data analysis and intelligence platform for e-commerce.",
+      "language": "Python",
+      "tags": ["AI", "Data Platform", "E-commerce"]
+    },
+    {
+      "name": "BI-DataMining",
+      "url": "https://github.com/CLAY8l/BI-DataMining",
+      "description": "Employee absence analysis with data warehousing, OLAP, Power BI, and K-Means clustering.",
+      "language": "Python",
+      "tags": ["BI", "OLAP", "Clustering"]
+    },
+    {
+      "name": "Cleaning-Bank-Marketing-Campaign-Data",
+      "url": "https://github.com/CLAY8l/Cleaning-Bank-Marketing-Campaign-Data",
+      "description": "Tidy bank marketing dataset pipeline splitting, updating values, and exporting typed CSVs.",
+      "language": "Jupyter Notebook",
+      "tags": ["ETL", "Data Cleaning", "Pandas"]
+    },
+    {
+      "name": "Clothing-Shopping-App",
+      "url": "https://github.com/CLAY8l/Clothing-Shopping-App",
+      "description": "Android e-commerce app built with Jetpack Compose, Room Database, Firebase, and MVVM.",
+      "language": "Kotlin",
+      "tags": ["Android", "Compose", "Firebase"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@meeevxs",
+      "url": "https://instagram.com/meeevxs",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@CLAY8l",
+      "url": "https://github.com/CLAY8l",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/meeevxs.dev",
+      "url": "https://linkedin.com/in/meeevxs.dev",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "rachidneddabel25@gmail.com",
+      "url": "mailto:rachidneddabel25@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
