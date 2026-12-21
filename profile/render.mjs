@@ -326,65 +326,14 @@ function rasterizePixelText(text) {
 }
 
 // ---------------------------------------------------------------------------
-// Photo -> 40x40 mosaic matrix (auto background detection + shade ramp)
+// Photo -> crisp embedded base64 data URI (keeps original photo intact)
 // ---------------------------------------------------------------------------
-async function readPhotoMosaic(photoPath, gridSize = 40) {
-  const { data, info } = await sharp(photoPath)
-    .resize(gridSize, gridSize, { fit: "cover", position: "center" })
-    .ensureAlpha()
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-
-  const lum = [];
-  for (let i = 0; i < gridSize * gridSize; i++) {
-    const r = data[i * info.channels];
-    const g = data[i * info.channels + 1];
-    const b = data[i * info.channels + 2];
-    const a = data[i * info.channels + 3] / 255;
-    lum.push(a < 0.15 ? -1 : 0.2126 * r + 0.7152 * g + 0.0722 * b);
-  }
-
-  // Estimate plain background luminance from the 4 corners and outer rim median.
-  const rim = [];
-  for (let y = 0; y < gridSize; y++) {
-    for (let x = 0; x < gridSize; x++) {
-      if (x === 0 || y === 0 || x === gridSize - 1 || y === gridSize - 1) {
-        const v = lum[y * gridSize + x];
-        if (v >= 0) rim.push(v);
-      }
-    }
-  }
-  rim.sort((a, b) => a - b);
-  const bgLum = rim.length ? rim[Math.floor(rim.length / 2)] : 0;
-
-  // Keep foreground contrast values.
-  const fgValues = lum.filter((v) => v >= 0 && Math.abs(v - bgLum) > 20);
-  const minFg = fgValues.length ? Math.min(...fgValues) : 0;
-  const maxFg = fgValues.length ? Math.max(...fgValues) : 255;
-  const span = Math.max(1, maxFg - minFg);
-
-  // Store normalized intensity: 0 = empty background, 1..6 = shade levels.
-  const matrix = [];
-  for (let y = 0; y < gridSize; y++) {
-    const row = [];
-    for (let x = 0; x < gridSize; x++) {
-      const v = lum[y * gridSize + x];
-      if (v < 0 || Math.abs(v - bgLum) <= 20) {
-        row.push(0);
-      } else {
-        // Normalize foreground distance so portraits & high-contrast logos read crisply.
-        const norm = Math.max(0, Math.min(1, (v - minFg) / span));
-        // Slight gamma lift makes thin badge strokes and facial midtones pop cleanly at 40x40.
-        const lifted = Math.pow(norm, 0.72);
-        const shade = bgLum < 128
-          ? 1 + Math.round(lifted * 5) // brighter pixel on dark bg -> higher index
-          : 1 + Math.round((1 - lifted) * 5); // darker pixel on light bg -> higher index
-        row.push(Math.max(1, Math.min(6, shade)));
-      }
-    }
-    matrix.push(row);
-  }
-  return matrix;
+async function readPhotoDataUri(photoPath, size = 512) {
+  const buf = await sharp(photoPath)
+    .resize(size, size, { fit: "cover", position: "center" })
+    .jpeg({ quality: 92, mozjpeg: true })
+    .toBuffer();
+  return `data:image/jpeg;base64,${buf.toString("base64")}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -593,46 +542,15 @@ function sampleBadge(x, y, palette, isSample) {
 // ---------------------------------------------------------------------------
 // Card 1: Header (1280x420)
 // ---------------------------------------------------------------------------
-async function renderHeaderCard(config, palette, mode, mosaicMatrix) {
+async function renderHeaderCard(config, palette, mode, photoDataUri) {
   const W = 1280;
   const H = 420;
-  const shades = buildSevenShades(palette.squares);
-  // Flip foreground shade mapping between light and dark mode so the photo always reads crisply.
-  const shadeFor = (v) => {
-    if (v === 0) return shades[0];
-    // For both modes, shades[1..6] progress from subtle (close to empty) to
-    // highest-contrast accent (deepest red in light mode, brightest coral in dark mode).
-    return shades[Math.max(1, Math.min(6, v))];
-  };
 
-  // Left: 40x40 mosaic
-  const gridN = mosaicMatrix.length;
-  const mSize = 6.5;
-  const mGap = 2.0;
-  const mPitch = mSize + mGap;
-  const mTotal = gridN * mPitch - mGap;
+  // Left: original profile photo embedded intact inside a clean rounded square frame.
+  const mTotal = 338;
   const mx0 = 44;
   const my0 = (H - mTotal) / 2;
-
-  const mosaicRects = [];
-  for (let y = 0; y < gridN; y++) {
-    for (let x = 0; x < gridN; x++) {
-      const v = mosaicMatrix[y][x];
-      const fill = shadeFor(v);
-      const cx = (mx0 + x * mPitch).toFixed(1);
-      const cy = (my0 + y * mPitch).toFixed(1);
-      if (v === 0) {
-        mosaicRects.push(
-          `<rect x="${cx}" y="${cy}" width="${mSize}" height="${mSize}" rx="1.6" fill="${fill}" opacity="0.55"/>`
-        );
-      } else {
-        const wave = Math.floor((x + y) / 10); // 0..7 stagger bands keeps CSS tiny
-        mosaicRects.push(
-          `<rect class="px-b${wave}" x="${cx}" y="${cy}" width="${mSize}" height="${mSize}" rx="1.6" fill="${fill}"/>`
-        );
-      }
-    }
-  }
+  const avatarClipId = `hdr-avatar-clip-${mode}`;
 
   // Right: 5x7 pixel font name on a contribution-style square grid
   const bitmap = rasterizePixelText(config.name);
@@ -684,21 +602,6 @@ async function renderHeaderCard(config, palette, mode, mosaicMatrix) {
   const dividerX = 408;
 
   // CSS animations (12s loop; finished state from 24% -> 88%, resting state = finished!)
-  const bandCSS = Array.from({ length: 8 }, (_, i) => {
-    const start = (i * 1.4).toFixed(2);
-    const done = (start * 1 + 4.5).toFixed(2);
-    return `
-      .px-b${i} { opacity: 1; animation: hdr-pop-${i} 12s ease-in-out infinite; }
-      @keyframes hdr-pop-${i} {
-        0% { opacity: 0.12; }
-        ${start}% { opacity: 0.12; }
-        ${done}% { opacity: 1; }
-        88% { opacity: 1; }
-        96% { opacity: 0.12; }
-        100% { opacity: 0.12; }
-      }`;
-  }).join("");
-
   const nmCSS = Array.from({ length: 16 }, (_, i) => {
     const s = (2 + i * 1.1).toFixed(2);
     const e = (Number(s) + 3.2).toFixed(2);
@@ -724,7 +627,12 @@ async function renderHeaderCard(config, palette, mode, mosaicMatrix) {
   const locY = roleY + 34;
 
   const css = `
-    ${bandCSS}
+    .avatar-wrap { opacity: 1; animation: avatar-in 12s ease-out infinite; }
+    @keyframes avatar-in {
+      0%, 2% { opacity: 0.15; }
+      14%, 88% { opacity: 1; }
+      96%, 100% { opacity: 0.15; }
+    }
     ${nmCSS}
     .sweep-bar { opacity: 0; animation: hdr-sweep 12s ease-in-out infinite; }
     @keyframes hdr-sweep {
@@ -742,6 +650,9 @@ async function renderHeaderCard(config, palette, mode, mosaicMatrix) {
   `;
 
   const defs = `
+    <clipPath id="${avatarClipId}">
+      <rect x="${mx0}" y="${my0}" width="${mTotal}" height="${mTotal}" rx="16"/>
+    </clipPath>
     <clipPath id="${clipId}">
       ${clipCells.join("")}
     </clipPath>
@@ -753,9 +664,11 @@ async function renderHeaderCard(config, palette, mode, mosaicMatrix) {
   `;
 
   const body = `
-    <!-- Portrait frame backdrop -->
-    <rect x="${mx0 - 10}" y="${my0 - 10}" width="${(mTotal + 20).toFixed(1)}" height="${(mTotal + 20).toFixed(1)}" rx="12" fill="none" stroke="${palette.border}" stroke-width="1.2"/>
-    <g>${mosaicRects.join("")}</g>
+    <!-- Original profile photo frame -->
+    <g class="avatar-wrap">
+      <rect x="${mx0 - 1}" y="${my0 - 1}" width="${mTotal + 2}" height="${mTotal + 2}" rx="17" fill="#000000" stroke="${palette.border}" stroke-width="1.5"/>
+      <image href="${photoDataUri}" x="${mx0}" y="${my0}" width="${mTotal}" height="${mTotal}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${avatarClipId})"/>
+    </g>
 
     <!-- Subtle vertical rule -->
     <line x1="${dividerX}" y1="40" x2="${dividerX}" y2="${H - 40}" stroke="${palette.border}" stroke-width="1"/>
@@ -1760,7 +1673,7 @@ async function main() {
   const config = JSON.parse(await fs.readFile(CONFIG_PATH, "utf8"));
   const data = await loadData(config);
   const photoPath = path.resolve(ROOT, config.photo || "profile/avatar.jpg");
-  const mosaic = await readPhotoMosaic(photoPath, 40);
+  const photoDataUri = await readPhotoDataUri(photoPath, 512);
 
   await fs.mkdir(CARDS_DIR, { recursive: true });
 
@@ -1773,7 +1686,7 @@ async function main() {
 
   for (const mode of ["light", "dark"]) {
     const palette = config.theme[mode];
-    await writeCard("header", mode, await renderHeaderCard(config, palette, mode, mosaic));
+    await writeCard("header", mode, await renderHeaderCard(config, palette, mode, photoDataUri));
     await writeCard("about", mode, await renderAboutCard(config, palette, mode));
     await writeCard("stack", mode, await renderStackCard(config, palette, mode));
     await writeCard("stats", mode, await renderStatsCard(config, data, palette, mode));
