@@ -36,43 +36,43 @@
     </style>
     
   </defs>
-  <rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1.5"/>
   
     <!-- Top accent strip -->
-    <rect class="pj-bar" x="34" y="0.75" width="562" height="3" rx="1.5" fill="#E1141A"/>
+    <rect class="pj-bar" x="34" y="0.75" width="562" height="3" rx="1.5" fill="#BCBCBC"/>
 
     <g class="pj-body">
       <!-- Square repo icon -->
-      <g transform="translate(34, 34)" fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(34, 34)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <rect x="1" y="2" width="16" height="16" rx="3"/>
         <line x1="6" y1="7" x2="12" y2="7"/>
         <line x1="6" y1="11" x2="10" y2="11"/>
       </g>
-      <text x="64" y="49" class="mono" font-size="19" font-weight="700" fill="#FBF3EC">DataMind</text>
+      <text x="64" y="49" class="mono" font-size="19" font-weight="700" fill="#FFFFFF">DataMind</text>
 
       <!-- External arrow icon -->
-      <g transform="translate(578, 34)" fill="none" stroke="#A98F8B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(578, 34)" fill="none" stroke="#9A9A9A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M5 13L13 5"/>
         <path d="M6 5h7v7"/>
       </g>
 
       <!-- Description -->
-      <text x="34" y="88" class="mono" font-size="14" fill="#A98F8B">Distributed AI-powered data analysis and intelligence</text><text x="34" y="113" class="mono" font-size="14" fill="#A98F8B">platform for e-commerce.</text>
+      <text x="34" y="88" class="mono" font-size="14" fill="#9A9A9A">Distributed AI-powered data analysis and intelligence</text><text x="34" y="113" class="mono" font-size="14" fill="#9A9A9A">platform for e-commerce.</text>
 
-      <line x1="34" y1="146" x2="596" y2="146" stroke="#2E1A1C" stroke-width="1"/>
+      <line x1="34" y1="146" x2="596" y2="146" stroke="#2A2A2A" stroke-width="1"/>
 
       <!-- Language square + tags -->
-      <rect class="pj-pip" x="34" y="170" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
-      <text x="52" y="180" class="mono" font-size="12.5" fill="#FBF3EC">Python</text>
+      <rect class="pj-pip" x="34" y="170" width="11" height="11" rx="2.5" fill="#FFFFFF"/>
+      <text x="52" y="180" class="mono" font-size="12.5" fill="#FFFFFF">Python</text>
       
-      <rect x="116.8" y="164" width="52" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="142.8" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">AI</text>
+      <rect x="116.8" y="164" width="52" height="24" rx="5" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
+      <text x="142.8" y="179.5" class="mono" font-size="11.5" fill="#9A9A9A" text-anchor="middle">AI</text>
     
-      <rect x="176.8" y="164" width="112" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="232.8" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">Data Platform</text>
+      <rect x="176.8" y="164" width="112" height="24" rx="5" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
+      <text x="232.8" y="179.5" class="mono" font-size="11.5" fill="#9A9A9A" text-anchor="middle">Data Platform</text>
     
-      <rect x="296.8" y="164" width="91" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="342.3" y="179.5" class="mono" font-size="11.5" fill="#A98F8B" text-anchor="middle">E-commerce</text>
+      <rect x="296.8" y="164" width="91" height="24" rx="5" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
+      <text x="342.3" y="179.5" class="mono" font-size="11.5" fill="#9A9A9A" text-anchor="middle">E-commerce</text>
     
     </g>
   

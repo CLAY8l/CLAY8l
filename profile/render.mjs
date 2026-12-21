@@ -711,8 +711,8 @@ async function renderHeaderCard(config, palette, mode, mosaicMatrix) {
       }`;
   }).join("");
 
-  const sweepColor = mode === "dark" ? "#FFFFFF" : "#FFF8F5";
-  const sweepOpacity = mode === "dark" ? "0.55" : "0.72";
+  const sweepColor = "#FFFFFF";
+  const sweepOpacity = mode === "dark" ? "0.75" : "0.62";
   const sweepW = Math.round(gridW * 0.24);
   const sweepId = `hdr-sweep-${mode}`;
   const clipId = `hdr-name-clip-${mode}`;
@@ -1112,11 +1112,11 @@ async function renderLanguagesCard(config, data, palette, mode) {
   if (otherSize > 0) top.push({ name: "Other", size: otherSize, color: palette.secondary });
 
   const allocated = allocatePercentages(top, 100);
-  // Harmonious palette anchored in theme shades + warm complementary neutral for lower ranks.
+  // Pure monochrome grayscale ramp anchored in the theme palette.
   const swatchColors =
     mode === "dark"
-      ? [palette.squares[4], palette.squares[3], palette.squares[2], "#D9A79C", "#7F6461", "#544042"]
-      : [palette.squares[3], palette.squares[4], palette.squares[2], palette.squares[1], "#9A7D78", "#C8B1AC"];
+      ? ["#FFFFFF", "#CCCCCC", "#999999", "#6B6B6B", "#4A4A4A", "#303030"]
+      : ["#0A0A0A", "#333333", "#626262", "#919191", "#B8B8B8", "#D6D6D6"];
 
   const gridCells = [];
   allocated.forEach((lang, idx) => {
@@ -1290,8 +1290,8 @@ async function renderStreakCard(config, data, palette, mode) {
         const start = (18 + (li / longestCount) * 18).toFixed(2);
         const end = (Number(start) + 2.5).toFixed(2);
         const cls = `stk-${li}`;
-        const litFill = mode === "dark" ? "#FF8A8D" : palette.squares[4];
-        const ringColor = mode === "dark" ? "#FFFFFF" : "#5A0B0F";
+        const litFill = mode === "dark" ? "#FFFFFF" : "#0A0A0A";
+        const ringColor = mode === "dark" ? "#9A9A9A" : "#555555";
         cells.push(
           `<rect class="stk-base ${cls}" x="${rx}" y="${ry}" width="${sq}" height="${sq}" rx="2.5" fill="${litFill}" stroke="${ringColor}" stroke-width="1.2"/>`
         );
@@ -1332,7 +1332,7 @@ async function renderStreakCard(config, data, palette, mode) {
         `<rect x="${gx0 + 36 + i * 15}" y="${legY}" width="11" height="11" rx="2" fill="${c}"/>`
     ),
     `<text x="${gx0 + 36 + 5 * 15 + 4}" y="${legY + 10}" class="mono" font-size="11" fill="${palette.secondary}">More</text>`,
-    `<rect x="${gx0 + 170}" y="${legY}" width="11" height="11" rx="2" fill="${mode === "dark" ? "#FF8A8D" : palette.squares[4]}" stroke="${mode === "dark" ? "#FFFFFF" : "#5A0B0F"}" stroke-width="1.1"/>`,
+    `<rect x="${gx0 + 170}" y="${legY}" width="11" height="11" rx="2" fill="${mode === "dark" ? "#FFFFFF" : "#0A0A0A"}" stroke="${mode === "dark" ? "#9A9A9A" : "#555555"}" stroke-width="1.1"/>`,
     `<text x="${gx0 + 188}" y="${legY + 10}" class="mono" font-size="11" fill="${palette.secondary}">Longest streak</text>`,
   ];
   regularChars.push("Longest streak");

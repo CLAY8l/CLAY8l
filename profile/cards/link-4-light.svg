@@ -49,14 +49,14 @@
     </style>
     
   </defs>
-  <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="14" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1.5"/>
   
     <g class="lk-ico" style="transform-origin: 42px 44px;">
-      <rect x="18" y="20" width="48" height="48" rx="11" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1.2"/>
-      <g transform="translate(30.0, 32.0) scale(1.0000)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#E1141A"/></g>
+      <rect x="18" y="20" width="48" height="48" rx="11" fill="#EFEFEF" stroke="#DCDCDC" stroke-width="1.2"/>
+      <g transform="translate(30.0, 32.0) scale(1.0000)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#404040"/></g>
     </g>
-    <rect class="lk-p0" x="251" y="18" width="6" height="6" rx="1.2" fill="#F7C6BF"/><rect class="lk-p1" x="260" y="18" width="6" height="6" rx="1.2" fill="#F08A80"/><rect class="lk-p2" x="269" y="18" width="6" height="6" rx="1.2" fill="#E1141A"/><rect class="lk-p3" x="278" y="18" width="6" height="6" rx="1.2" fill="#9A0B10"/>
-    <text x="80" y="42" class="mono" font-size="16" font-weight="700" fill="#1E0B0C">Email</text>
-    <text x="80" y="61" class="mono" font-size="11.5" fill="#7A5E5A">rachidneddabel25@gmai…</text>
+    <rect class="lk-p0" x="251" y="18" width="6" height="6" rx="1.2" fill="#C8C8C8"/><rect class="lk-p1" x="260" y="18" width="6" height="6" rx="1.2" fill="#8A8A8A"/><rect class="lk-p2" x="269" y="18" width="6" height="6" rx="1.2" fill="#404040"/><rect class="lk-p3" x="278" y="18" width="6" height="6" rx="1.2" fill="#0A0A0A"/>
+    <text x="80" y="42" class="mono" font-size="16" font-weight="700" fill="#0A0A0A">Email</text>
+    <text x="80" y="61" class="mono" font-size="11.5" fill="#666666">rachidneddabel25@gmai…</text>
   
 </svg>

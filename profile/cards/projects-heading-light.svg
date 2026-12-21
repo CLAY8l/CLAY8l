@@ -47,11 +47,11 @@
     </style>
     
   </defs>
-  <rect x="0.75" y="0.75" width="1278.5" height="70.5" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="70.5" rx="14" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1.5"/>
   
-    <rect x="44" y="30" width="12" height="12" rx="2.5" fill="#9A0B10"/>
-    <text x="66" y="41" class="mono" font-size="14" font-weight="700" fill="#1E0B0C">PROJECTS</text>
-    <text x="156" y="41" class="mono" font-size="13.5" fill="#7A5E5A">4 featured repositories</text>
-    <rect class="ph-sq ph-0" x="1162" y="31" width="10" height="10" rx="2" fill="#F1E2DD"/><rect class="ph-sq ph-1" x="1178" y="31" width="10" height="10" rx="2" fill="#F7C6BF"/><rect class="ph-sq ph-2" x="1194" y="31" width="10" height="10" rx="2" fill="#F08A80"/><rect class="ph-sq ph-3" x="1210" y="31" width="10" height="10" rx="2" fill="#E1141A"/><rect class="ph-sq ph-4" x="1226" y="31" width="10" height="10" rx="2" fill="#9A0B10"/>
+    <rect x="44" y="30" width="12" height="12" rx="2.5" fill="#0A0A0A"/>
+    <text x="66" y="41" class="mono" font-size="14" font-weight="700" fill="#0A0A0A">PROJECTS</text>
+    <text x="156" y="41" class="mono" font-size="13.5" fill="#666666">4 featured repositories</text>
+    <rect class="ph-sq ph-0" x="1162" y="31" width="10" height="10" rx="2" fill="#EFEFEF"/><rect class="ph-sq ph-1" x="1178" y="31" width="10" height="10" rx="2" fill="#C8C8C8"/><rect class="ph-sq ph-2" x="1194" y="31" width="10" height="10" rx="2" fill="#8A8A8A"/><rect class="ph-sq ph-3" x="1210" y="31" width="10" height="10" rx="2" fill="#404040"/><rect class="ph-sq ph-4" x="1226" y="31" width="10" height="10" rx="2" fill="#0A0A0A"/>
   
 </svg>
