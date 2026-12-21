@@ -99,17 +99,17 @@
   "theme": {
     "light": {
       "card": "#FFFFFF",
-      "border": "#DCDCDC",
-      "text": "#0A0A0A",
-      "secondary": "#666666",
-      "squares": ["#EFEFEF", "#C8C8C8", "#8A8A8A", "#404040", "#0A0A0A"]
+      "border": "#D0D7DE",
+      "text": "#1F2328",
+      "secondary": "#656D76",
+      "squares": ["#EBEDF0", "#9BE9A8", "#40C463", "#30A14E", "#216E39"]
     },
     "dark": {
-      "card": "#0A0A0A",
-      "border": "#2A2A2A",
+      "card": "#0D1117",
+      "border": "#30363D",
       "text": "#FFFFFF",
-      "secondary": "#9A9A9A",
-      "squares": ["#1B1B1B", "#404040", "#767676", "#BCBCBC", "#FFFFFF"]
+      "secondary": "#9BA4AE",
+      "squares": ["#161B22", "#0E4429", "#006D32", "#26A641", "#39D353"]
     }
   }
 }

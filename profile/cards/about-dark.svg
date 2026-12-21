@@ -49,53 +49,53 @@
     </style>
     
   </defs>
-  <rect x="0.75" y="0.75" width="1278.5" height="344.5" rx="16" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="344.5" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
   
     <!-- Top bar -->
-    <rect x="44" y="34" width="12" height="12" rx="2.5" fill="#FFFFFF"/>
+    <rect x="44" y="34" width="12" height="12" rx="2.5" fill="#39D353"/>
     <text x="66" y="45" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">ABOUT</text>
-    <text x="128" y="45" class="mono" font-size="13.5" fill="#9A9A9A">$ git log --graph --oneline --decorate</text>
-    <rect x="1194" y="35" width="10" height="10" rx="2" fill="#404040"/>
-    <rect x="1210" y="35" width="10" height="10" rx="2" fill="#767676"/>
-    <rect x="1226" y="35" width="10" height="10" rx="2" fill="#FFFFFF"/>
-    <line x1="40" y1="62" x2="1240" y2="62" stroke="#2A2A2A" stroke-width="1"/>
+    <text x="128" y="45" class="mono" font-size="13.5" fill="#9BA4AE">$ git log --graph --oneline --decorate</text>
+    <rect x="1194" y="35" width="10" height="10" rx="2" fill="#0E4429"/>
+    <rect x="1210" y="35" width="10" height="10" rx="2" fill="#006D32"/>
+    <rect x="1226" y="35" width="10" height="10" rx="2" fill="#39D353"/>
+    <line x1="40" y1="62" x2="1240" y2="62" stroke="#30363D" stroke-width="1"/>
 
     <!-- Vertical branch line -->
-    <line class="branch-line" x1="58" y1="100" x2="58" y2="268" stroke="#767676" stroke-width="3" stroke-linecap="round"/>
+    <line class="branch-line" x1="58" y1="100" x2="58" y2="268" stroke="#006D32" stroke-width="3" stroke-linecap="round"/>
 
     <!-- Commit rows -->
     
       <g class="commit-row commit-0">
-        <rect x="51" y="93" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
-        <text x="90" y="105" class="mono" font-size="15.5" fill="#9A9A9A">3ac46d0</text>
-        <rect x="184" y="87" width="122" height="24" rx="5" fill="#1B1B1B" stroke="#BCBCBC" stroke-width="1.2"/>
-         <text x="245" y="104" class="mono" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">(HEAD -&gt; main)</text>
-        <text x="320" y="105" class="mono" font-size="16"><tspan fill="#FFFFFF" font-weight="700">feat:</tspan><tspan dx="9" fill="#FFFFFF">building DataMind AI ecommerce intelligence</tspan></text>
-        <text x="1236" y="105" class="mono" font-size="14" fill="#9A9A9A" text-anchor="end">today</text>
+        <rect x="51" y="93" width="14" height="14" rx="3" fill="#39D353" stroke="#0D1117" stroke-width="2"/>
+        <text x="90" y="105" class="mono" font-size="15.5" fill="#9BA4AE">3ac46d0</text>
+        <rect x="184" y="87" width="122" height="24" rx="5" fill="#161B22" stroke="#26A641" stroke-width="1.2"/>
+         <text x="245" y="104" class="mono" font-size="12" font-weight="700" fill="#39D353" text-anchor="middle">(HEAD -&gt; main)</text>
+        <text x="320" y="105" class="mono" font-size="16"><tspan fill="#39D353" font-weight="700">feat:</tspan><tspan dx="9" fill="#FFFFFF">building DataMind AI ecommerce intelligence</tspan></text>
+        <text x="1236" y="105" class="mono" font-size="14" fill="#9BA4AE" text-anchor="end">today</text>
       </g>
     
       <g class="commit-row commit-1">
-        <rect x="51" y="149" width="14" height="14" rx="3" fill="#767676" stroke="#0A0A0A" stroke-width="2"/>
-        <text x="90" y="161" class="mono" font-size="15.5" fill="#9A9A9A">585f9ba</text>
+        <rect x="51" y="149" width="14" height="14" rx="3" fill="#006D32" stroke="#0D1117" stroke-width="2"/>
+        <text x="90" y="161" class="mono" font-size="15.5" fill="#9BA4AE">585f9ba</text>
         
-        <text x="184" y="161" class="mono" font-size="16"><tspan fill="#FFFFFF" font-weight="700">learn:</tspan><tspan dx="9" fill="#FFFFFF">scaling ML pipelines, OLAP &amp; LLM workflows</tspan></text>
-        <text x="1236" y="161" class="mono" font-size="14" fill="#9A9A9A" text-anchor="end">this week</text>
+        <text x="184" y="161" class="mono" font-size="16"><tspan fill="#39D353" font-weight="700">learn:</tspan><tspan dx="9" fill="#FFFFFF">scaling ML pipelines, OLAP &amp; LLM workflows</tspan></text>
+        <text x="1236" y="161" class="mono" font-size="14" fill="#9BA4AE" text-anchor="end">this week</text>
       </g>
     
       <g class="commit-row commit-2">
-        <rect x="51" y="205" width="14" height="14" rx="3" fill="#404040" stroke="#0A0A0A" stroke-width="2"/>
-        <text x="90" y="217" class="mono" font-size="15.5" fill="#9A9A9A">12c68e4</text>
+        <rect x="51" y="205" width="14" height="14" rx="3" fill="#0E4429" stroke="#0D1117" stroke-width="2"/>
+        <text x="90" y="217" class="mono" font-size="15.5" fill="#9BA4AE">12c68e4</text>
         
-        <text x="184" y="217" class="mono" font-size="16"><tspan fill="#FFFFFF" font-weight="700">ship:</tspan><tspan dx="9" fill="#FFFFFF">employee absence BI &amp; K-Means clustering</tspan></text>
-        <text x="1236" y="217" class="mono" font-size="14" fill="#9A9A9A" text-anchor="end">last month</text>
+        <text x="184" y="217" class="mono" font-size="16"><tspan fill="#39D353" font-weight="700">ship:</tspan><tspan dx="9" fill="#FFFFFF">employee absence BI &amp; K-Means clustering</tspan></text>
+        <text x="1236" y="217" class="mono" font-size="14" fill="#9BA4AE" text-anchor="end">last month</text>
       </g>
     
       <g class="commit-row commit-3">
-        <rect x="51" y="261" width="14" height="14" rx="3" fill="#404040" stroke="#0A0A0A" stroke-width="2"/>
-        <text x="90" y="273" class="mono" font-size="15.5" fill="#9A9A9A">9b940e4</text>
+        <rect x="51" y="261" width="14" height="14" rx="3" fill="#0E4429" stroke="#0D1117" stroke-width="2"/>
+        <text x="90" y="273" class="mono" font-size="15.5" fill="#9BA4AE">9b940e4</text>
         
-        <text x="184" y="273" class="mono" font-size="16"><tspan fill="#FFFFFF" font-weight="700">init:</tspan><tspan dx="9" fill="#FFFFFF">started data, Python &amp; AI engineering journey</tspan></text>
-        <text x="1236" y="273" class="mono" font-size="14" fill="#9A9A9A" text-anchor="end">2024</text>
+        <text x="184" y="273" class="mono" font-size="16"><tspan fill="#39D353" font-weight="700">init:</tspan><tspan dx="9" fill="#FFFFFF">started data, Python &amp; AI engineering journey</tspan></text>
+        <text x="1236" y="273" class="mono" font-size="14" fill="#9BA4AE" text-anchor="end">2024</text>
       </g>
     
   

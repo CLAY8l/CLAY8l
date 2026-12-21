@@ -36,14 +36,14 @@
     </style>
     
   </defs>
-  <rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
   
     <!-- Top accent strip -->
-    <rect class="pj-bar" x="34" y="0.75" width="562" height="3" rx="1.5" fill="#BCBCBC"/>
+    <rect class="pj-bar" x="34" y="0.75" width="562" height="3" rx="1.5" fill="#26A641"/>
 
     <g class="pj-body">
       <!-- Square repo icon -->
-      <g transform="translate(34, 34)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(34, 34)" fill="none" stroke="#39D353" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <rect x="1" y="2" width="16" height="16" rx="3"/>
         <line x1="6" y1="7" x2="12" y2="7"/>
         <line x1="6" y1="11" x2="10" y2="11"/>
@@ -51,28 +51,28 @@
       <text x="64" y="49" class="mono" font-size="14.5" font-weight="700" fill="#FFFFFF">Cleaning-Bank-Marketing-Campaign-Data</text>
 
       <!-- External arrow icon -->
-      <g transform="translate(578, 34)" fill="none" stroke="#9A9A9A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(578, 34)" fill="none" stroke="#9BA4AE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M5 13L13 5"/>
         <path d="M6 5h7v7"/>
       </g>
 
       <!-- Description -->
-      <text x="34" y="88" class="mono" font-size="14" fill="#9A9A9A">Tidy bank marketing dataset pipeline splitting, updating</text><text x="34" y="113" class="mono" font-size="14" fill="#9A9A9A">values, and exporting typed CSVs.</text>
+      <text x="34" y="88" class="mono" font-size="14" fill="#9BA4AE">Tidy bank marketing dataset pipeline splitting, updating</text><text x="34" y="113" class="mono" font-size="14" fill="#9BA4AE">values, and exporting typed CSVs.</text>
 
-      <line x1="34" y1="146" x2="596" y2="146" stroke="#2A2A2A" stroke-width="1"/>
+      <line x1="34" y1="146" x2="596" y2="146" stroke="#30363D" stroke-width="1"/>
 
       <!-- Language square + tags -->
-      <rect class="pj-pip" x="34" y="170" width="11" height="11" rx="2.5" fill="#FFFFFF"/>
+      <rect class="pj-pip" x="34" y="170" width="11" height="11" rx="2.5" fill="#39D353"/>
       <text x="52" y="180" class="mono" font-size="12.5" fill="#FFFFFF">Jupyter Notebook</text>
       
-      <rect x="194.8" y="164" width="52" height="24" rx="5" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
-      <text x="220.8" y="179.5" class="mono" font-size="11.5" fill="#9A9A9A" text-anchor="middle">ETL</text>
+      <rect x="194.8" y="164" width="52" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="220.8" y="179.5" class="mono" font-size="11.5" fill="#9BA4AE" text-anchor="middle">ETL</text>
     
-      <rect x="254.8" y="164" width="112" height="24" rx="5" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
-      <text x="310.8" y="179.5" class="mono" font-size="11.5" fill="#9A9A9A" text-anchor="middle">Data Cleaning</text>
+      <rect x="254.8" y="164" width="112" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="310.8" y="179.5" class="mono" font-size="11.5" fill="#9BA4AE" text-anchor="middle">Data Cleaning</text>
     
-      <rect x="374.8" y="164" width="63" height="24" rx="5" fill="#1B1B1B" stroke="#2A2A2A" stroke-width="1"/>
-      <text x="406.3" y="179.5" class="mono" font-size="11.5" fill="#9A9A9A" text-anchor="middle">Pandas</text>
+      <rect x="374.8" y="164" width="63" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="406.3" y="179.5" class="mono" font-size="11.5" fill="#9BA4AE" text-anchor="middle">Pandas</text>
     
     </g>
   

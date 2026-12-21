@@ -651,7 +651,7 @@ async function renderHeaderCard(config, palette, mode, photoDataUri) {
 
   const defs = `
     <clipPath id="${avatarClipId}">
-      <rect x="${mx0}" y="${my0}" width="${mTotal}" height="${mTotal}" rx="16"/>
+      <circle cx="${mx0 + mTotal / 2}" cy="${my0 + mTotal / 2}" r="${mTotal / 2}"/>
     </clipPath>
     <clipPath id="${clipId}">
       ${clipCells.join("")}
@@ -664,9 +664,9 @@ async function renderHeaderCard(config, palette, mode, photoDataUri) {
   `;
 
   const body = `
-    <!-- Original profile photo frame -->
+    <!-- Original profile photo (circular, matching GitHub avatar) -->
     <g class="avatar-wrap">
-      <rect x="${mx0 - 1}" y="${my0 - 1}" width="${mTotal + 2}" height="${mTotal + 2}" rx="17" fill="#000000" stroke="${palette.border}" stroke-width="1.5"/>
+      <circle cx="${mx0 + mTotal / 2}" cy="${my0 + mTotal / 2}" r="${mTotal / 2 + 1.5}" fill="#000000" stroke="${palette.border}" stroke-width="2"/>
       <image href="${photoDataUri}" x="${mx0}" y="${my0}" width="${mTotal}" height="${mTotal}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${avatarClipId})"/>
     </g>
 
@@ -1025,11 +1025,11 @@ async function renderLanguagesCard(config, data, palette, mode) {
   if (otherSize > 0) top.push({ name: "Other", size: otherSize, color: palette.secondary });
 
   const allocated = allocatePercentages(top, 100);
-  // Pure monochrome grayscale ramp anchored in the theme palette.
+  // Green & white ramp anchored in GitHub's contribution greens.
   const swatchColors =
     mode === "dark"
-      ? ["#FFFFFF", "#CCCCCC", "#999999", "#6B6B6B", "#4A4A4A", "#303030"]
-      : ["#0A0A0A", "#333333", "#626262", "#919191", "#B8B8B8", "#D6D6D6"];
+      ? ["#39D353", "#26A641", "#006D32", "#0E4429", "#A6F3B4", "#FFFFFF"]
+      : ["#216E39", "#30A14E", "#40C463", "#9BE9A8", "#165028", "#C8F5D0"];
 
   const gridCells = [];
   allocated.forEach((lang, idx) => {
@@ -1203,8 +1203,8 @@ async function renderStreakCard(config, data, palette, mode) {
         const start = (18 + (li / longestCount) * 18).toFixed(2);
         const end = (Number(start) + 2.5).toFixed(2);
         const cls = `stk-${li}`;
-        const litFill = mode === "dark" ? "#FFFFFF" : "#0A0A0A";
-        const ringColor = mode === "dark" ? "#9A9A9A" : "#555555";
+        const litFill = mode === "dark" ? "#39D353" : "#216E39";
+        const ringColor = mode === "dark" ? "#A6F3B4" : "#0E4429";
         cells.push(
           `<rect class="stk-base ${cls}" x="${rx}" y="${ry}" width="${sq}" height="${sq}" rx="2.5" fill="${litFill}" stroke="${ringColor}" stroke-width="1.2"/>`
         );
@@ -1245,7 +1245,7 @@ async function renderStreakCard(config, data, palette, mode) {
         `<rect x="${gx0 + 36 + i * 15}" y="${legY}" width="11" height="11" rx="2" fill="${c}"/>`
     ),
     `<text x="${gx0 + 36 + 5 * 15 + 4}" y="${legY + 10}" class="mono" font-size="11" fill="${palette.secondary}">More</text>`,
-    `<rect x="${gx0 + 170}" y="${legY}" width="11" height="11" rx="2" fill="${mode === "dark" ? "#FFFFFF" : "#0A0A0A"}" stroke="${mode === "dark" ? "#9A9A9A" : "#555555"}" stroke-width="1.1"/>`,
+    `<rect x="${gx0 + 170}" y="${legY}" width="11" height="11" rx="2" fill="${mode === "dark" ? "#39D353" : "#216E39"}" stroke="${mode === "dark" ? "#A6F3B4" : "#0E4429"}" stroke-width="1.1"/>`,
     `<text x="${gx0 + 188}" y="${legY + 10}" class="mono" font-size="11" fill="${palette.secondary}">Longest streak</text>`,
   ];
   regularChars.push("Longest streak");
